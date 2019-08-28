@@ -1,20 +1,22 @@
-# 使い方
-## 基本的な使い方
+# Usage
+## Basic usage
 ![main_window](https://github.com/AonaSuzutsuki/MabinogiKeyConverter/wiki/docs/images/main_window.png)  
 
-画面中央のデカデカとしたボタンを押すことで有効と無効の切り替えができます。  
-**Now Disabledと表記されている場合は無効化**されています。  
-**Now Enabledと表記されている場合は有効化**されています。  
-有効化中のみキーの入れ替えを行いますので入れ替えを行う場合は有効化してください。  
+You can switch between enabled and disabled by pressing the big button in the center of the screen.  
 
-## マビノギ検出
-**Detect Mabinogi**のチェック（バツマーク）を入れることでマビノギが起動している場合に有効化すると自動でマビノギを検出し、マビノギのみに有効化します。  
-将来的には有効化中でも自動で検知できるようにする予定ですが、まだ対応できていません。  
+If it is displayed "**Now Disabled**", it is disabled.  
+If it is displayed "**Now Enabled**", it is enabled.  
 
-## キーマッピング
+The key is exchanged only during enabled.  
+
+## Mabinogi Detection
+Enabled "**Detect Mabinogi**" will automatically detect mabinogi and the key is exchanged when only mabinogi is running.  
+
+## Key mapping
 ![key_mapping1](https://github.com/AonaSuzutsuki/MabinogiKeyConverter/wiki/docs/images/key_mapping1.png)  
 ![key_mapping2](https://github.com/AonaSuzutsuki/MabinogiKeyConverter/wiki/docs/images/key_mapping2.png)  
-キーマッピングは**Keyboard Mapping**ボタンより起動できます。  
-ここでは変換したいキーをクリックし、2枚目の設定画面で変換するキーを押すことで設定できます。  
-例えば**左のCtrlキーを左のAltに変換したい**場合は**左のCtrlをクリックし、キーボード側で左のAltキー**を押します。  
-なお、マッピングを削除したい場合は何も入力しないままOKを押すと削除されます。  
+
+Key mapping can be started from "**Keyboard Mapping**".
+You can click the key that you want to convert and press the key to set on the second setting screen.  
+For example, if you want to convert "Left Ctrl" key to "Left Alt", click " Left Ctrl" and press the "Left Alt" key on the keyboard side.  
+If you want to delete the mapping, press "OK" without entering anything.  
