@@ -10,7 +10,7 @@ If it is displayed "**Now Enabled**", it is enabled.
 The key is exchanged only during enabled.  
 
 ## Only apply to any processes
-Enabled "**Only apply to any processes**" will automatically detect mabinogi and the key is exchanged when only mabinogi is running.  
+Enabled "**Only apply to any processes**" will automatically detect some registered processes and the key is exchanged when only those running.  
 
 ### Register any processes
 ![register_processes](docs/images/register_processes.png)  
